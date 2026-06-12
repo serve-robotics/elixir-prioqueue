@@ -49,12 +49,12 @@ defmodule Prioqueue do
       iex> Enum.map(pqueue, fn x -> x * 2 end)
       [2, 4, 4, 6, 10, 20]
 
-  ### `FunLand.Reducable`
+  ### `FunLand.Reducible`
 
   which allows the reduction of a Prioqueue into some other value.
 
       iex> pqueue = Enum.into([1, 2, 3, 10, 5, 2], Prioqueue.empty())
-      iex> FunLand.Reducable.reduce(pqueue, 0, fn acc, x -> acc + x end)
+      iex> FunLand.Reducible.reduce(pqueue, 0, fn acc, x -> acc + x end)
       23
 
   ### `FunLand.Combinable`

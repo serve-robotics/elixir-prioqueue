@@ -19,7 +19,7 @@ defmodule Prioqueue.Implementations.SkewHeap do
 
   # FunLand Behaviours, and autogenerates Enumerable and Collectable protocol definitions.
   use FunLand.Combinable
-  use FunLand.Reducable
+  use FunLand.Reducible
 
   def empty(opts \\ []) do
     cmp_fun = Keyword.get(opts, :cmp_fun, &Prioqueue.Helper.cmp/2)

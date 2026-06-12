@@ -29,7 +29,8 @@ defmodule Prioqueue.Mixfile do
       # {:dep_from_git, git: "https://github.com/elixir-lang/my_dep.git", tag: "0.1.0"},
       {:extractable, "~> 0.2"},
       {:insertable, "~> 0.2"},
-      {:fun_land, "~> 0.10.0"},
+      {:fun_land,
+       git: "https://github.com/serve-robotics/elixir-fun_land.git", branch: "elixir-1.19"},
       {:ex_doc, "~> 0.14", only: :dev}
     ]
   end

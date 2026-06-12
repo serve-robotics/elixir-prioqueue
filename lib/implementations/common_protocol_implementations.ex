@@ -10,7 +10,8 @@ for module <- [
       import Inspect.Algebra
 
       def inspect(prioqueue, opts) do
-        concat ["##{inspect(@for)}<", Inspect.List.inspect(Prioqueue.Protocol.to_list(prioqueue), opts) ,">"]
+        {list_doc, _} = Inspect.List.inspect(Prioqueue.Protocol.to_list(prioqueue), opts)
+        concat [string("##{inspect(@for)}<"), list_doc, string(">")]
       end
     end
 
@@ -60,6 +61,10 @@ for module <- [
 
       def count(prioqueue) do
         {:ok, Prioqueue.Protocol.size(prioqueue)}
+      end
+
+      def slice(_prioqueue) do
+        {:error, __MODULE__}
       end
     end
 end
