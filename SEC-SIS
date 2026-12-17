@@ -1,6 +1,6 @@
+# Repository-specific service identification (catch-all first: last matching entry wins)
+*  SIS:1.0:elixir-prioqueue::
+
 /.github/  SIS:1.0:github::
 /.github/workflows/  SIS:1.0:github:workflows:
 /.github/workflows/security*  SIS:1.0:github:workflows:security
-
-# Repository-specific service identification
-*  SIS:1.0:elixir-prioqueue::
