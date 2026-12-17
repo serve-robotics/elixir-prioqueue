@@ -1,0 +1,9 @@
+# Default security classification
+*  SCS:1.0/SC:S/NE:C/PII:Y/SI:Y
+
+# Repository-specific classification: third-party Elixir library fork, not deployed,
+# no network exposure, no PII or sensitive information
+*  SCS:1.0/SC:N/NE:L/PII:N/SI:N
+
+# Default security workflows classification
+.github/workflows/security*  SCS:1.0/SC:M/NE:H/PII:Y/SI:Y

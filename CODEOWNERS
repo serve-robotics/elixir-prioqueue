@@ -1,0 +1,7 @@
+# Repository default owner (first: last matching entry wins)
+*  @serve-robotics/dev-tools
+
+# Security baseline
+.github/workflows/security*  @serve-robotics/security
+CODEOWNERS  @serve-robotics/security
+SEC-*  @serve-robotics/security
