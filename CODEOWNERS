@@ -1,5 +1,5 @@
 # Repository default owner (first: last matching entry wins)
-*  @serve-robotics/sw-leads
+*  @serve-robotics/dev-tools
 
 # Security baseline
 .github/workflows/security*  @serve-robotics/security
